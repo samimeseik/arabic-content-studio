@@ -1,59 +1,54 @@
-# Platform Formats — Arabic Content Specs
+# Platform Formats
+
+Last reviewed: December 2026. Platform limits change. Lines with a link are documented;
+everything else is editorial judgement. Check the platform's own help pages before
+relying on a technical limit, and the account's own analytics before relying on a length.
 
 ## Instagram
 
-| Format | Length | Notes |
-|--------|--------|-------|
-| Caption | 2,200 chars max | First 125 visible — hook critical |
-| Reel | 15s–90s optimal | 30-60s highest completion rate |
-| Carousel | 3-10 slides | 7 slides = max engagement historically |
-| Stories | 15s per slide | Text-heavy Stories underperform — visual first |
+- **Hashtags:** Instagram announced in December 2025 that it is gradually limiting
+  captions to five hashtags on posts and reels, and it recommends a few targeted tags
+  over many generic ones
+  ([Social Media Today](https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/)).
+- **Caption:** the feed hides most of a long caption behind «المزيد», so the first line
+  must make sense alone.
+- **Carousel:** one idea per slide. Order slides right to left in the design, then check
+  how the app actually swipes before publishing.
+- **Reels:** keep Arabic captions large, short and away from interface buttons.
 
 ## TikTok
 
-| Format | Length | Notes |
-|--------|--------|-------|
-| Short | 15-30s | Entertainment, trends |
-| Standard | 30-60s | Educational, storytelling |
-| Long | 1-3 min | Only if hook is exceptional |
-| Max | 10 min | Avoid unless established audience |
+- Make the subject clear in the first line, spoken or written.
+- Let the idea set the length. Cut anything that repeats.
 
 ## YouTube
 
-| Format | Length | Notes |
-|--------|--------|-------|
-| Short | Under 60s | Vertical, no chapters |
-| Standard | 8-20 min | Sweet spot for Arabic educational content |
-| Long | 20-60 min | Podcast-style, interviews |
-| Podcast | 45-90 min | High retention if strong guest |
+- **Chapters:** the list must start at 00:00 and contain at least three timestamps in
+  ascending order, each chapter at least 10 seconds long
+  ([YouTube Help](https://support.google.com/youtube/answer/9884579?hl=en)).
+- **Shorts:** YouTube has a help page on Shorts of up to three minutes. Read the current
+  conditions there ([YouTube Help](https://support.google.com/youtube/answer/15424877?hl=en)).
+- **Title:** put the subject first. Long titles are cut on small screens.
+- **Description:** use the opening lines to say what the video answers.
 
-**Title**: 55-60 characters
-**Description**: First 150 chars are the meta — treat as headline
+## Podcast
 
-## Podcast (Audio)
-
-| Format | Length | Notes |
-|--------|--------|-------|
-| Short-form | 10-20 min | News, daily briefing, tips |
-| Standard | 30-45 min | Interviews, educational |
-| Long-form | 60-90 min | Deep interviews, narrative |
-| Avoid | 90+ min | Requires exceptional content to hold |
-
-**Chapters**: Always — Arabic listeners use them
-**Show notes**: 150 words max, Arabic, SEO-aware
+- The right length is the length the conversation deserves. Cut repetition, not depth.
+- Give show notes a summary, timestamps, guest name and links.
 
 ## LinkedIn
 
-| Format | Length | Notes |
-|--------|--------|-------|
-| Post | 150-300 words | Sweet spot for Arabic LinkedIn |
-| Article | 800-1500 words | Less reach than posts currently |
-| Video | 1-3 min | Native video > link to YouTube |
+- MSA or educated colloquial both work, depending on the writer's own voice.
+- Short paragraphs. One idea per post.
 
-## X / Twitter
+## X
 
-| Format | Length | Notes |
-|--------|--------|-------|
-| Single tweet | Max 280 chars | Hook must standalone |
-| Thread | 5-10 tweets | Educational, analysis |
-| Space | 30-60 min | Live audio — high engagement in Gulf |
+- Each post in a thread should be understandable if it is shared alone.
+- Check the account's current character limit before drafting.
+
+## All Platforms: Arabic Layout
+
+- Mixed Arabic and Latin text can reorder punctuation, numbers and handles. Preview it in
+  the app.
+- Do not letter-space Arabic. It breaks the connections between letters.
+- Add captions to spoken video, and correct automatic captions by hand.

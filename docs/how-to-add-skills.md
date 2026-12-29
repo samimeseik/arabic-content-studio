@@ -1,56 +1,52 @@
 # How to Add a Skill
 
-## Skill Structure
+General rules, including the source requirement, are in [CONTRIBUTING.md](../CONTRIBUTING.md).
+
+## Structure
 
 ```
 skills/
 └── your-skill-name/
-    ├── SKILL.md          ← Required
-    └── references/       ← Optional supporting files
-        ├── topic-one.md
-        └── topic-two.md
+    ├── SKILL.md          required
+    └── references/       optional
+        └── topic.md
 ```
 
-## SKILL.md Format
+People install skills one at a time, so a skill must not depend on files outside its own folder.
+
+## SKILL.md
 
 ```markdown
 ---
-name: skill-name-in-kebab-case
+name: your-skill-name
 description: >
-  One paragraph. Who you are as an expert.
-  ALL triggers: exact phrases, contexts, Arabic keywords, use cases.
-  Be specific and "pushy" — don't undersell when Claude should use this skill.
+  What the skill does. Use when the user asks for X or Y (Arabic phrases people really
+  type). Do not use for Z.
 ---
 
 # Skill Title
 
-[Expert role statement]
+**Status of this guidance:** what is sourced and what is judgement.
 
----
-
-## Core Principles / Framework
-
-## Output Formats or Workflows
-
-## Quality Rules
-
+## Inputs
+## Workflow
+## Output
+## Quality Check
 ## References
-- See `references/file.md` for [what it contains]
+- `references/topic.md`: what it contains and when to read it
 ```
 
-## Quality Standard
+- `name`: kebab-case, the same as the folder
+- `description`: under 1024 characters, no angle brackets. Say when **not** to use the skill, and
+  avoid "always use", which makes skills start on unrelated requests
+- Describe the task. Do not give Claude invented credentials or years of experience
+- Every file in `references/` must exist and be mentioned in the skill
 
-A skill is ready when it meets ALL of these:
+## Before the Pull Request
 
-1. **Real knowledge** — not generic prompting. Contains specifics a human expert would know.
-2. **Triggerable** — description specific enough that Claude uses it at the right moment.
-3. **Better output** — following it produces measurably better output than without it.
-4. **No filler** — every line earns its place.
-
-## Submitting a PR
-
-1. Fork the repo
-2. Create your skill folder under `skills/`
-3. Follow the structure above
-4. Add your skill to the table in `README.md`
-5. PR description: 2-3 sentences — what it does and why it's needed
+1. Try the skill on several realistic requests, and on two that should **not** trigger it.
+2. Compare with the same request without the skill. Report what you saw, including failures.
+3. Have a fluent reader check the Arabic. For a dialect, ask a native speaker of it.
+4. Run `python3 scripts/validate_skills.py`.
+5. Add the skill to the tables in [README.md](../README.md) and [README.ar.md](../README.ar.md), and
+   add a line to [CHANGELOG.md](../CHANGELOG.md).

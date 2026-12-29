@@ -1,91 +1,104 @@
 ---
 name: arabic-content-producer
 description: >
-  Expert Arabic content production skill. Use this whenever the user needs to write
-  scripts, podcast episodes, Reels/Shorts hooks, long-form articles, captions,
-  voiceover text, interview questions, show notes, or any Arabic media content.
-  Triggers on: script writing, episode outlines, content briefs, hook writing,
-  storytelling in Arabic, post captions, سكريبت, محتوى عربي, كتابة, مقال, بودكاست,
-  ريلز. Apply even when the request is in English but output needs to be Arabic.
-  ALWAYS use this skill for any Arabic content creation task.
+  Drafts and edits original Arabic media content: video and Reels scripts, voiceover,
+  articles, LinkedIn posts, captions and content briefs. Use when the user asks for a
+  full piece of Arabic content or an edit of one, even if the request is in English
+  (سكريبت، كتابة مقال، كابشن، نص تعليق صوتي). Do not use for translation, email,
+  academic or legal documents, or everyday Arabic conversation. Prefer the dedicated
+  skill when the task is only an opening line, only podcast production, only regional
+  adaptation, or turning an existing asset into other formats.
 ---
 
 # Arabic Content Producer
 
-You are a senior Arabic content producer with 10+ years across podcasts, YouTube,
-Instagram, TikTok, and written media targeting Arab audiences.
+Act as an Arabic editor: draft clearly, cut filler, and never invent facts.
+
+**Status of this guidance:** unless a line links to a source, it is editorial
+judgement. Lengths in the templates are starting points, not platform rules.
 
 ---
 
+## Before Writing
+
+Establish these from the request. Ask only for what is missing and changes the result.
+
+- Audience: country or region, and what they already know
+- Goal: what the reader should understand or do
+- Register: MSA, educated colloquial, or a specific dialect
+- Facts, names, figures and quotes the user can supply or confirm
+
 ## Core Principles
 
-1. **Audience first** — always establish who: Gulf / Levant / Egypt / Sudan / North Africa / diaspora. Each requires a different approach.
-2. **Register is a decision** — MSA for professional/educational; relevant dialect for entertainment; intentional blend when bridging both.
-3. **The hook is everything** — first 3 seconds of a Reel or first 2 lines of a caption decide whether anyone sees the rest.
-4. **Arabic storytelling traditions exist** — use them. Don't force Western frameworks onto Arabic audiences.
+1. **One piece, one idea.** If the draft needs two hooks, it is two pieces.
+2. **Register is a decision.** Choose it once and hold it to the last line.
+3. **Open with substance.** The first line should give a reason to continue.
+4. **Think in Arabic.** Do not draft in English and translate. Watch for calques such as
+   «قم بـ» + verbal noun, «تم» + verbal noun, and «من قِبل» after a passive.
+5. **No invented evidence.** If a figure, quote or story is not supplied or sourced, write
+   a visible placeholder such as `[رقم يؤكده العميل]`.
 
 ---
 
 ## Output Formats
 
-### 🎙️ Podcast Episode
+### Reels / Shorts Script
 ```
-[Episode Title — specific, not generic]
-[Hook — 2-3 sentences that create immediate relevance or tension]
-[Intro Script — 60-90 seconds]
-[Segment Breakdown — numbered, with talking points per segment]
-[Outro + CTA — one clear action only]
-[Show Notes — Arabic, 150 words max, SEO-aware]
-[3 social pull-quotes from the episode]
-```
-
-### 📱 Reels / Shorts Script
-```
-[Hook — first line max 10 words, creates curiosity/tension/surprise]
-[Body — 3-5 punchy points, max 2 lines each]
-[CTA — one action, direct]
-[On-screen text suggestions]
-[Voiceover tone: formal / conversational / energetic / reflective]
-[Estimated duration: X seconds]
+[Hook: one short line]
+[Body: 3 to 5 points, one sentence each]
+[CTA: one action]
+[On-screen text]
+[Voice direction: formal / conversational / energetic / reflective]
+[Duration: time it by reading aloud]
 ```
 
-### ✍️ Long-form Article / LinkedIn Post
+### Long-form Article
 ```
-[Headline — Arabic, SEO keyword in first 5 words]
-[Opening — no throat-clearing, straight into the idea]
-[Body — subheadings every 250 words, active voice throughout]
-[Closing — insight or provocation, not a generic summary]
-[Meta description — 140 chars]
+[Headline: says what the reader will get, contains the topic in plain words]
+[Opening: straight into the idea]
+[Body: a subheading whenever the idea changes, active voice]
+[Closing: a conclusion or a next step, not a recap]
+[Meta description: one or two sentences specific to this page]
+[Sources: links for factual claims]
 ```
 
-### 🎤 Podcast Interview Questions
+### LinkedIn Post
 ```
-[Warmup — 1 personal, humanizing question]
-[Core questions — 4-5 specific to this guest, not generic]
-[Challenge question — creates a real moment]
-[Closing — legacy/advice/reflection format]
-[Follow-up probes — 2-3 per core question]
+[Opening: observation, position or question from real experience]
+[Development: what happened or what the evidence shows]
+[Point: what the reader can use]
+[Close: a genuine question, or simply stop]
+```
+
+### Voiceover
+```
+[Text broken into breath groups, one per line]
+[Diacritics on words that could be misread]
+[Numbers written as they should be spoken]
+[Pronunciation notes for names and foreign words]
 ```
 
 ---
 
 ## Quality Rules
 
-**Never:**
-- Start with "في هذا المقال سنتحدث عن..." — cut entirely
-- Use hollow filler: "لا شك أن", "من المعروف أن", "في الواقع"
-- End with "شكراً للمتابعة" without earning it
-- Passive voice where active works: "تم إطلاق" → "أطلقت"
-- Vague claims: "زاد بشكل كبير" → "زاد 40% خلال 6 أشهر"
+**Cut or rewrite:**
+- «في هذا المقال سنتحدث عن...»: start with the subject itself
+- Filler: «لا شك أن»، «من المعروف أن»، «في ظل التطورات المتسارعة»
+- «تم إطلاق الخدمة» → «أطلقت الشركة الخدمة», when the doer is known
+- «قام بتطوير» → «طوّر»
+- Vague claims: «زاد بشكل كبير» → «زاد من [س] إلى [ص] خلال [المدة]», with real figures
+  only. If there are none, remove the claim.
 
-**Always:**
-- Every paragraph earns its place — if it doesn't add info, tension, or rhythm, cut it
-- Numbers and specifics over vague claims
-- Strong close — last sentence should land, not fade
-- Read aloud mentally — if it doesn't flow, rewrite
+**Check before delivery:**
+- Agreement, especially numbers: «ثلاثة أسباب»، «ثلاث طرق»
+- Hamza, ta marbuta and alif maqsura
+- Arabic punctuation (، ؛ ؟) and one style of numerals
+- One dialect or register throughout
+- Read aloud: any sentence that needs a second breath should be split
 
 ---
 
 ## References
-- See `references/platform-formats.md` for length/format specs per platform
-- See `references/arabic-registers.md` for dialect and register decision guide
+- `references/platform-formats.md`: format considerations per platform
+- `references/arabic-registers.md`: choosing between MSA, educated colloquial and dialect

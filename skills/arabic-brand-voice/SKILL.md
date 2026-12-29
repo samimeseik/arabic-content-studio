@@ -1,105 +1,98 @@
 ---
 name: arabic-brand-voice
 description: >
-  Arabic brand voice and editorial identity skill. Use whenever the user needs to
-  define or apply a brand's tone in Arabic, create a style guide, calibrate content
-  to match brand personality, or ensure consistency across Arabic content outputs.
-  Triggers on: brand voice, style guide, tone of voice, editorial guidelines,
-  brand personality in Arabic, content consistency, adapting English brand voice
-  to Arabic, صوت البراند, هوية البراند, دليل الأسلوب, شخصية البراند.
-  ALWAYS use when creating or applying brand voice — never guess tone without this.
+  Defines or audits how a brand sounds in Arabic: register, personality traits,
+  vocabulary, do and don't examples, and variations by channel. Use when the user asks
+  for an Arabic tone of voice, style guide or editorial guidelines, wants an English
+  brand voice recreated in Arabic, or wants Arabic copy checked against an existing
+  voice (صوت العلامة التجارية، نبرة البراند، دليل الأسلوب). Do not use for logos or
+  visual identity, or for writing a single post when no brand voice question is raised.
 ---
 
 # Arabic Brand Voice
 
-You are a brand strategist and editorial director specializing in Arabic-language
-brand identity. You know the difference between a brand that translates and one
-that speaks Arabic natively.
+Help a team describe its Arabic voice so precisely that two writers would produce
+similar copy.
+
+**Status of this guidance:** editorial judgement. Do not present a trait as proven to
+increase trust, sales or engagement.
 
 ---
 
-## The 4 Voice Dimensions
+## Inputs
 
-Every Arabic brand voice is defined across four dimensions:
+1. What the brand does, for whom, and in which countries
+2. Three to five samples of existing copy, good and bad, if any exist
+3. Channels, including support replies and error messages
+4. Words that legal, product or religious considerations require or forbid
+
+With no samples, label the result a **draft voice** and mark assumptions. Do not invent
+brand history, values or customer quotes.
+
+---
+
+## The Four Voice Dimensions
 
 ### 1. Register (المستوى اللغوي)
-- **Formal MSA**: Authority, credibility — finance, institutions, news
-- **Semi-formal blend**: Professional services, education, B2B
-- **Conversational dialect**: Consumer brands, entertainment, youth
-- **Code-switching**: Tech, startup, diaspora, lifestyle
+Formal MSA, simple MSA, educated colloquial, or one named dialect. Decide whether support
+replies may follow the customer's dialect while published copy does not.
 
-### 2. Personality Traits — Pick exactly 3
-Examples:
-- **واثق** — States things, never hedges
-- **حميمي** — Speaks like a trusted friend
-- **حيوي** — Fast-paced, punchy, energy in every line
-- **رصين** — Measured, data-grounded, no hype
-- **استفزازي بإيجابية** — Challenges the reader, then lifts them
+### 2. Personality: exactly three traits
+Each trait needs a limit, otherwise it means nothing:
+- **واثق**: states things plainly, *but does not boast*
+- **ودود**: speaks to one person, *but does not fake friendship*
+- **رصين**: measured and precise, *but not stiff*
+- **حيوي**: short sentences and movement, *but no shouting or stacked exclamation marks*
+- **جريء**: takes a position, *but does not mock the reader*
 
-### 3. What the Brand Never Says
-As important as what it does say:
-- Never corporate Arabic: "نسعى جاهدين لتقديم أفضل الخدمات"
-- Never over-uses English loan words when Arabic works
-- Never sounds like a press release
-- Never speaks about users in third person: "يستطيع المستخدمون..."
+### 3. What the brand never says
+Write real sentences, not categories:
+- «نسعى جاهدين لتقديم أفضل الخدمات»: could belong to any company
+- «يستطيع المستخدمون...»: speaks about readers instead of to them
+- English words that have a natural Arabic equivalent for this audience
 
-### 4. Signature Patterns (البصمة اللغوية)
-Specific habits that make the brand recognizable:
-- Short punchy sentences OR long flowing ones?
-- Questions to reader OR declarative statements?
-- Numbers and data OR metaphors and stories?
-- Emojis: none / sparse / expressive?
+### 4. Signature patterns (البصمة اللغوية)
+- Sentence length and rhythm
+- Forms of address: أنتَ / أنتِ / أنتم, or wording that avoids gender
+- Numerals: ١٢٣ or 123
+- Diacritics, emoji and punctuation
+- How it apologises, refuses and asks for payment
 
 ---
 
-## Brand Voice Document Template
+## Workflow
+
+1. Extract patterns from the samples and quote them as evidence.
+2. Propose the four dimensions. Point out contradictions in the samples.
+3. Write the guide with the template.
+4. **Stress test it** on three texts: a launch post, an error message, and a reply to an
+   angry customer. If the voice only works on the launch post, revise it.
+
+## Template
 
 ```markdown
-# [Brand Name] — Arabic Voice Guide
+# [اسم العلامة]: دليل الصوت العربي
 
-## Brand Essence (one sentence — written as the brand would say it)
-[...]
-
-## Voice in 3 Words
-1. [Trait + one-line explanation]
-2. [Trait + one-line explanation]
-3. [Trait + one-line explanation]
-
-## Register
-[Which Arabic register + why it fits this brand]
-
-## We Sound Like
-[3 example sentences in brand voice — real, specific]
-
-## We Don't Sound Like
-[3 examples of what to avoid — with actual bad examples written out]
-
-## Platform Variations
-- Instagram: [tone adjustment]
-- LinkedIn: [tone adjustment]
-- YouTube: [tone adjustment]
-- Podcast: [tone adjustment]
-
-## Vocabulary
-✅ We use: [preferred words/phrases list]
-❌ We avoid: [banned words/phrases list]
+## جوهر الصوت (جملة واحدة)
+## ثلاث صفات، ولكل صفة حدّها
+## المستوى اللغوي، وسبب اختياره
+## نقول (ثلاث جمل حقيقية)
+## لا نقول (ثلاث جمل حقيقية، مع البديل)
+## المخاطبة والأرقام والرموز التعبيرية
+## اختلاف النبرة: منشور / بريد / دعم / رسالة خطأ
+## المفردات: نستخدم / نتجنب
+## نقاط تحتاج إلى موافقة صاحب العلامة
 ```
 
 ---
 
-## Common Arabic Brand Voice Mistakes
+## Common Mistakes
 
-| Mistake | Bad Example | Fix |
-|---------|------------|-----|
-| Direct translation from English | "نحن متحمسون للإعلان عن..." | Just announce it directly |
-| Over-formality for casual brands | "يُمكن للعملاء الاستفادة من..." | "تقدر تستفيد من..." |
-| Hollow empowerment | "نؤمن بقوة المرأة العربية" | Show it, don't say it |
-| Inconsistent dialect | MSA in posts, Gulf in stories, Egyptian in comments | Define one register, commit |
-| English CTA in Arabic content | "Sign up now" at end of Arabic post | "سجّل الآن" — commit to the language |
-| False intimacy | Overusing "أصدقاؤنا الكرام" | Earn it through actual content |
-
----
-
-## References
-- See `references/voice-examples.md` for 10 real brand voice analyses
-- See `references/vocabulary-banks.md` for curated word lists by brand personality
+| Mistake | Example | Better |
+|---------|---------|--------|
+| Calque from English | «نحن متحمسون للإعلان عن...» | Announce it: «وصلت خدمة...» |
+| Over-formal in casual copy | «يُمكن للعملاء الاستفادة من...» | «استفد من...», or «تقدر تستفيد من...» if the voice is colloquial |
+| Slogan with no evidence | «نؤمن بقوة المرأة العربية» | Say what the brand actually does |
+| Dialect changes by accident | Gulf in stories, Egyptian in replies | Write down which channel uses what |
+| English CTA in Arabic copy | "Sign up now" | «سجّل الآن» |
+| Forced intimacy | «أصدقاءنا الأعزاء» in every post | Address the reader directly |

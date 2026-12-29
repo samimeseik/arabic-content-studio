@@ -1,18 +1,14 @@
 ---
-name: New Skill Request
-about: Propose a new skill for the Arabic Content Studio
+name: New skill request
+about: Propose a new skill · اقتراح مهارة جديدة
 title: '[SKILL] '
-labels: 'new-skill'
+labels: ''
 ---
 
-## What should this skill do?
-<!-- One sentence description -->
+## What should this skill do? · ماذا تفعل المهارة؟
 
-## When should it trigger?
-<!-- What user phrases or contexts should activate it? -->
+## When should it be used, and when not? · متى تُستخدم، ومتى لا تُستخدم؟
 
-## What professional knowledge would it encode?
-<!-- Not generic — what specific expertise should it contain? -->
+## What knowledge would it contain, and from which sources? · ما المعرفة التي تضمها، وما مصادرها؟
 
-## Why is this missing from the current skill set?
-<!-- Gap it fills -->
+## Why do the current skills not cover it? · لماذا لا تكفي المهارات الحالية؟

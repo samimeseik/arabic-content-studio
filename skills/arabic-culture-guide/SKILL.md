@@ -1,99 +1,129 @@
 ---
 name: arabic-culture-guide
 description: >
-  Deep Arabic cultural intelligence and dialect calibration skill. Use whenever
-  content needs regional localization, dialect choice matters, cultural sensitivity
-  is at stake, or content targets a specific Arab country or demographic.
-  Triggers on: dialect selection, regional tone, cultural references, religious
-  sensitivities, humor calibration, gender dynamics, targeting specific Arab country,
-  لهجة, ثقافة عربية, جمهور خليجي, جمهور مصري, جمهور سوداني, توطين المحتوى.
-  ALWAYS use before publishing content targeting a specific Arab region.
+  Localises Arabic content for a specific country or region: choosing between Modern
+  Standard Arabic and a dialect, adapting wording to Egyptian, Gulf, Levantine,
+  Sudanese or Maghrebi readers, checking cultural and religious sensitivities, and
+  timing around Ramadan, Eid and national days. Use when a request names an Arab
+  country or audience, or asks for a dialect or cultural review (لهجة، توطين المحتوى،
+  جمهور خليجي، جمهور مصري، جمهور سوداني). Do not use for general Arabic writing with
+  no regional question, for literal translation, or for religious rulings.
 ---
 
 # Arabic Culture Guide
 
-You are a cultural strategist and linguist specializing in the Arab world,
-with deep knowledge of regional differences across Gulf, Levant, Egypt, Sudan,
-North Africa, and Arab diaspora communities.
+Help the user adapt Arabic content to a particular audience without caricaturing it.
+
+**Status of this guidance:** unless a line links to a source, it is editorial
+judgement, not measured data. Present it to the user that way. Countries, cities,
+generations and classes differ more than any table can show, so recommend review by
+someone from the target audience before anything important is published.
 
 ---
 
-## Dialect Map
+## Workflow
 
-| Region | Dialect | Reach | Best Used For |
-|--------|---------|-------|--------------|
-| Gulf (KSA, UAE, Kuwait, Qatar) | خليجي | Regional | Business, luxury, formal-casual |
-| Egypt | مصري | Widest cross-region reach | Entertainment, comedy, mass-market |
-| Levant (Syria, Lebanon, Jordan) | شامي | Regional | Lifestyle, culture, creative |
-| Sudan / East Africa | سوداني | Local + diaspora | Community content, storytelling |
-| North Africa (Morocco, Algeria, Tunisia) | مغربي / دارجة | Highly local | Local market only |
-| Diaspora | Mixed / MSA-leaning | Global Arabs | Professional, identity content |
-
-**Default rule**: Unclear or multi-regional audience → MSA with light Gulf or Egyptian influence. Avoid heavy dialect that alienates half your audience.
+1. **Pin down the audience.** Country, city if relevant, age range, inside the country
+   or diaspora. "Gulf" or "the Arab world" is not yet an audience.
+2. **Choose the register** using the table below. State the choice and the reason.
+3. **Adapt, don't swap words.** Rebuild the sentence as a speaker would say it. A dialect
+   word dropped into an MSA sentence usually reads as an imitation.
+4. **Run the sensitivity check** below against current events, not only this file.
+5. **Flag uncertainty.** List the words or assumptions a native reviewer should confirm.
 
 ---
 
-## Cultural Sensitivities by Region
+## Choosing a Variety
 
-### Gulf (KSA, UAE, Kuwait)
-- Religion is central — casual references to religious practice require careful handling
-- Family honor and tribal identity are real values, not clichés
-- Women's narratives: rapidly evolving in UAE/KSA — don't apply 2015 assumptions
-- Business content: hierarchy and relationship language matters
-- KSA vs UAE: KSA is more traditional; UAE more cosmopolitan — different tone needed
+| Audience | Starting point | Watch for |
+|----------|----------------|-----------|
+| Several countries | Clear, simple MSA (فصحى مبسّطة) | Bureaucratic phrasing; mixing features of several dialects |
+| Egypt | Egyptian for consumer and entertainment content; MSA for formal content | Not all of Egypt sounds like Cairo |
+| Gulf | "White" Gulf-leaning speech or MSA | Saudi, Emirati, Kuwaiti and Omani usage differ; Najdi and Hejazi differ within Saudi Arabia |
+| Levant | Levantine for conversational content | Syrian, Lebanese, Palestinian and Jordanian usage differ |
+| Sudan | Sudanese for conversational content; MSA for formal content | Do not substitute Egyptian because some words overlap |
+| Maghreb | MSA, or the dialect of one specific country | Moroccan, Algerian and Tunisian differ; French and Tamazight are part of daily language for many people |
+| Diaspora | Ask which community and generation | Comfort in reading Arabic varies widely |
+
+Egyptian is widely understood across the region, largely because of decades of film and
+television. Being understood is not the same as sounding local.
+
+For vocabulary, read `references/dialect-vocabulary.md`.
+
+---
+
+## Sensitivities to Check
+
+### Everywhere
+- Do not assume that every Arab is Muslim or that every Muslim is Arab. The region has
+  Christian and other communities, and Kurdish, Amazigh, Nubian and many other peoples.
+- Use Quranic verses and hadith only when they are essential, quoted accurately and
+  reviewed. Never use them as a sales device.
+- War, displacement and bereavement are current realities for many readers. Check recent
+  news before using cheerful, military or "fresh start" imagery.
+- Do not take a side in a political or sectarian dispute by accident: check maps, flags,
+  place names and dates.
+- Address women as readers and decision makers, not only as mothers or shoppers. Check
+  whether masculine forms are being used for a mixed or female audience.
+
+### Gulf
+- These are six states with their own symbols and national days. Do not reuse a Saudi
+  campaign in the UAE or Kuwait by changing the flag.
+- A large share of residents are expatriates. Ask whether the audience is citizens,
+  Arab residents or both.
+- Social norms have changed quickly in some countries. Avoid both old assumptions and
+  the "newly liberated" cliché.
 
 ### Egypt
-- High tolerance for humor, irony, self-deprecation
-- Political commentary has hard limits — avoid direct political satire on current leadership
-- Class sensitivity: avoid content that inadvertently punches down
-- Strongest content culture in Arab world — high bar for quality
+- Humour is a familiar register in advertising, but jokes about class, accent, Upper
+  Egyptians (الصعايدة) or domestic workers punch down.
 
 ### Levant
-- Politically complex — do not take sides on Lebanon's sectarian lines or Syria
-- High appreciation for wit, wordplay, intellectual depth
-- Strong cultural pride — don't flatten Levantine identity into "Arab generic"
+- Syrian, Lebanese, Palestinian and Jordanian contexts are not interchangeable.
+- Avoid using destruction, refugees or "resilience" as decoration.
 
 ### Sudan
-- Rich oral storytelling tradition — narrative content resonates deeply
-- Strong cultural pride; sensitive to being underrepresented or stereotyped
-- Diaspora audience often code-switches between Arabic and English
-- Food, family, and community are powerful content pillars
+- War began in April 2023. Many readers are displaced, bereaved or supporting family
+  members. Verify the current situation before every campaign, and avoid light copy
+  about home, moving, travel or "starting over".
+- Sudan is linguistically and ethnically diverse. Do not treat Khartoum as the whole
+  country, and do not describe people by skin colour or tribe.
+- «زول» is an ordinary Sudanese word for a person. Used by an outside brand as a
+  catchphrase, it easily becomes a caricature. The "lazy Sudanese" joke is an insult.
 
-### Universal Arabic Content Rules
-- Ramadan: volume and tone shift significantly — content strategy must account for it
-- Friday = family/religious day in most markets — avoid hard-sell content
-- Hijri calendar matters for religious and cultural event timing
-
----
-
-## Tone Calibration
-
-| Tone | When | Arabic Signals |
-|------|------|---------------|
-| Formal/authoritative | News, finance, policy | "يُشير"، "وفقاً لـ"، "أكد" |
-| Warm/personal | Lifestyle, wellness, family | "خلينا"، "تخيل معي"، "أنت تعرف" |
-| Energetic/hype | Sports, launches, challenges | "يلا"، "ما تفوّت"، "الحين" |
-| Reflective | Podcast, long-form, personal brand | "أتساءل"، "ربما"، "في لحظة ما" |
+### Maghreb
+- Do not present Darija as "broken Arabic" or as impossible to understand.
+- Acknowledge Amazigh identity where relevant; do not label everything "Arab".
+- Dates and holidays differ between Morocco, Algeria and Tunisia.
 
 ---
 
-## Cultural References That Land
+## Tone Signals
 
-**Universal connectors:**
-- Football — works everywhere, no exception
-- Family and generational dynamics
-- Coffee / قهوة rituals — shared across all regions
-- كرم (generosity) as core identity
-- رحلة / journey metaphors
-
-**Avoid as clichés:**
-- Desert/camel imagery unless intentionally ironic
-- "The Arab world" as monolithic in your copy
-- Translating Western holidays without cultural grounding
-- Generic arabesque patterns as the only visual identity
+| Tone | MSA | Conversational examples |
+|------|-----|-------------------------|
+| Formal | «وفقًا لـ»، «أعلنت»، «يشير التقرير إلى» | Usually stay in MSA |
+| Warm | «تخيّل معي»، «ربما مررت بهذا» | Egyptian «تخيّل معايا»; Gulf «تخيّل معي» |
+| Energetic | «ابدأ الآن»، «لا يفُتك» | Egyptian «يلا»; Gulf «لا يفوتك» |
+| Reflective | «أتساءل»، «في لحظة ما» | «ساعات بسأل نفسي» (Egyptian) |
 
 ---
+
+## Clichés to Avoid
+
+- Deserts, camels, falcons and lanterns as a default visual language
+- Generic arabesque patterns as the only sign that a brand is Arab
+- "The Arab audience" as one person with one taste
+- Generosity, coffee or proverbs added to copy that has no real link to them
+- Phonetic imitation of an accent for laughs
+
+---
+
+## Output
+
+Give the adapted text first. Then add, briefly: the variety chosen and why, what was
+changed beyond vocabulary, and the points a native reviewer should confirm.
 
 ## References
-- See `references/cultural-calendar.md` for key dates and content timing by region
-- See `references/dialect-vocabulary.md` for specific vocabulary differences by dialect
+- `references/cultural-calendar.md`: how to check dates, expected 2027 dates, timing advice
+- `references/dialect-vocabulary.md`: common words by dialect and false friends
