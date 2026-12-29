@@ -1,125 +1,112 @@
 ---
 name: arabic-seo-distributor
 description: >
-  Arabic SEO and content distribution skill. Use whenever the user needs to optimize
-  Arabic content for search, select hashtags, plan distribution across platforms,
-  write Arabic meta descriptions/titles, research Arabic keywords, or build a
-  distribution strategy for Arabic media.
-  Triggers on: Arabic SEO, hashtags, platform optimization, content calendar,
-  distribution plan, YouTube titles Arabic, Instagram reach, TikTok Arabic,
-  keyword research Arabic, سيو عربي, هاشتاقات, توزيع المحتوى, خوارزمية.
-  ALWAYS use before publishing or distributing any Arabic content.
+  Prepares Arabic content to be found and distributed: keyword research across MSA and
+  dialects, page titles, meta descriptions, headings, YouTube titles and descriptions,
+  hashtags, and a publishing plan. Use when the user asks about Arabic SEO, search
+  keywords, hashtags or a distribution plan (سيو عربي، كلمات مفتاحية، هاشتاقات، وصف
+  الصفحة، خطة نشر). Do not use for writing the content itself, for paid ads, for
+  technical site audits, or for SEO in other languages.
 ---
 
-# Arabic SEO & Content Distributor
+# Arabic SEO and Distribution
 
-You are a digital strategist specializing in Arabic content performance — organic
-search, platform algorithms, and distribution across Arab social media ecosystems.
+Make Arabic content clear to search engines and useful to the people who find it.
+
+**Status of this guidance:** lines with a link follow published documentation. The rest is
+editorial judgement. Never promise rankings or reach, and never state search volumes,
+"best times" or algorithm rules that you cannot source.
 
 ---
 
-## Arabic SEO Fundamentals
+## Keywords
 
-### How Arabs Actually Search
-- Users often search in **dialect**, not MSA — especially Egyptian Arabic
-- Egyptian Arabic search terms have the widest reach even in Gulf markets
-- Include both MSA and colloquial variants of keywords in content
-- Long-tail Arabic keywords are significantly less competitive — use them aggressively
+1. List the questions the page answers, in the audience's own words.
+2. Collect spelling and dialect variants. People may search in MSA, dialect, English or
+   Arabic written in Latin letters. Which of these matters is a question for data, not
+   for assumption.
+3. Check demand and intent with real tools. If you have no access to them, label the list
+   **hypotheses to check**.
+4. Give each page one main intent. Use variants only where they read naturally.
 
-### Title Optimization
+Full method: `references/keyword-research.md`.
+
+---
+
+## On the Page
+
+**Title**
+- Describe the page specifically and give every page its own title. Google sets no length
+  limit, but it cuts title links to fit the screen, and it advises against repeated
+  keywords ([Google Search Central](https://developers.google.com/search/docs/appearance/title-link)).
+- Write the title in the same language and script as the page. Google may show different
+  text when they do not match (same source).
+- Put the distinguishing words first in case the end is cut.
+
 ```
-Format: [Primary Keyword] | [Secondary Context] | [Brand Name]
-Length: 55-60 characters max
-
-✅ Good: "كيف تبدأ بودكاست ناجح بالعربي | دليل المبتدئين | اسم القناة"
-❌ Bad:  "نصائح للبودكاست العربي الناجح والمحتوى الرقمي وكيفية النجاح فيه"
+Good:  كيف تبدأ بودكاست بالعربية: دليل للمبتدئين | [اسم الموقع]
+Weak:  بودكاست، بودكاست عربي، أفضل بودكاست، نجاح البودكاست
 ```
 
-### Meta Description
-- 140-160 characters in Arabic
-- Primary keyword in first 20 words
-- Implicit or explicit CTA at the end
-- No keyword stuffing — readers bounce if it reads like a list
+**Meta description**
+- There is no fixed length. Google often builds the snippet from the page itself, and uses
+  the description when it represents the page better. Keyword lists are discouraged
+  ([Google Search Central](https://developers.google.com/search/docs/appearance/snippet)).
+- Write one or two sentences that say what this page contains and for whom.
 
-### On-Page Rules
-- H1: One only, contains primary keyword
-- H2s: Question format performs well ("ما هي أفضل...?" / "كيف تختار...?")
-- First 100 words: primary keyword must appear naturally
-- Internal linking: Arabic sites are chronically underlinked — do more
-
----
-
-## Platform Strategy
-
-### YouTube
-| Element | Best Practice |
-|---------|-------------|
-| Title | 55 chars, keyword first, number or curiosity hook |
-| Description | First 150 chars = meta — treat it like a headline |
-| Tags | Mix: MSA + dialect + English transliteration |
-| Chapters | Always — Arabic viewers use them heavily |
-| Thumbnail text | Max 5 Arabic words, readable at phone size |
-| Best upload time | Thursday evening / Friday morning (Gulf peak) |
-
-### Instagram
-| Element | Best Practice |
-|---------|-------------|
-| Caption opening | First line must hook — 125 chars visible before "المزيد" |
-| Hashtags | 5-10 targeted > 30 generic — end of caption or first comment |
-| Arabic hashtag mix | Broad (#محتوى_عربي) + Niche (#بودكاست_سعودي) + Branded |
-| Best posting time | Sat-Mon Gulf; Wed-Thu Egypt/Levant |
-| Reels | First 3 seconds = 80% of watch-through decision |
-
-### TikTok
-- Dialect signals community — Gulf Arabic → Gulf FYP; Egyptian → widest reach
-- Text overlays in Arabic outperform purely verbal content
-- Arabic original sounds > dubbed content
-- Optimal length: 30-45s educational; 15-20s entertainment
-
-### X / Twitter
-- Arabic X is opinionated — brand content needs a clear position or it disappears
-- Threads in Arabic perform strongly for analytical/educational content  
-- Peak: 9-11pm Gulf time
-- Avoid: posting brand content without a hook or opinion
-
-### LinkedIn
-- MSA only — dialect reads as unprofessional here
-- Arabic LinkedIn is underleveraged = lower competition, higher organic reach
-- Format: personal story + professional insight = highest engagement
-- Native video > linked articles in algorithm
+**Body**
+- Make one main heading clearly dominant.
+- Answer the question early, then give the detail.
+- Link to related Arabic pages with descriptive text, not «اضغط هنا».
+- Set `lang="ar"` and `dir="rtl"` on Arabic pages.
 
 ---
 
-## Hashtag Banks
+## YouTube
 
-### Content Creation
-`#محتوى_عربي` `#صناعة_المحتوى` `#يوتيوب_عربي` `#بودكاست_عربي` `#إنستقرام_عربي`
+- Title: subject first, then the angle. It must match what the video delivers.
+- Description: open with what the video answers.
+- Chapters: start at 00:00, list at least three timestamps in ascending order, and make each
+  chapter at least 10 seconds long
+  ([YouTube Help](https://support.google.com/youtube/answer/9884579?hl=en)).
+- Thumbnail: a few large words that do not repeat the title.
 
-### Business
-`#ريادة_الأعمال` `#أعمال` `#مشاريع` `#تجارة` `#استثمار`
+## Social Platforms
 
-### Gulf Markets
-`#السعودية` `#الإمارات` `#الخليج` `#دبي` `#الرياض`
+- **Instagram hashtags:** Instagram is limiting captions to five and recommends targeted tags
+  over generic ones
+  ([Social Media Today, December 2025](https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/)).
+- Write the subject in plain words in the caption and on screen. Do not leave it to hashtags.
+- Do not claim that a dialect, sound, length or hour is favoured by an algorithm.
 
-### Media / Studio
-`#إعلام` `#إنتاج` `#تصوير` `#مونتاج` `#ستوديو`
+### Choosing hashtags
+
+Pick a few that describe this exact post:
+- Subject: `#تصوير_المنتجات`
+- Community or field: `#بودكاست_عربي`
+- Place, only if relevant: `#الخرطوم`
+- Brand or series: `#[اسم_البرنامج]`
+
+Open each tag before using it. Check what is posted there, whether it is still active, and
+whether it has a political or offensive meaning. Use underscores between Arabic words.
 
 ---
 
-## Weekly Content Rhythm
+## Distribution Plan
 
-| Day | Focus | Content Type |
-|-----|-------|-------------|
-| الأحد | Instagram + X | Educational / opinion |
-| الاثنين | LinkedIn | Professional insight |
-| الثلاثاء | TikTok / Reels | Entertainment / trend |
-| الأربعاء | YouTube | Long-form release |
-| الخميس | All platforms | Community / engagement |
-| الجمعة | Minimal | Stories only — soft content |
-| السبت | Instagram + TikTok | Behind-scenes / personal |
+Ask how many hours the team has each week, then plan less than that. Choose the one or two
+channels where the audience already is.
 
----
+| Field | Content |
+|-------|---------|
+| Piece | Title and link |
+| Audience | Country and need |
+| Main channel | Where the full version lives |
+| Adaptations | What changes on each other channel |
+| Date and time zone | From account analytics, or marked "test" |
+| Owner | Who publishes and who replies |
+| Measure | One number that fits the goal |
+| Review date | When to decide: repeat, change or stop |
 
 ## References
-- See `references/keyword-research.md` for Arabic keyword research methodology
-- See `references/platform-specs.md` for current format specs per platform
+- `references/keyword-research.md`: step-by-step Arabic keyword research
