@@ -1,239 +1,121 @@
 ---
 name: logo-designer
 description: >
-  Professional logo design workflow skill. Use whenever the user wants to create
-  a logo, brand mark, wordmark, icon, or visual identity for any brand, company,
-  or product. Triggers on: logo design, brand identity, wordmark, monogram, brand
-  mark, visual identity, logo concept, logo brief, شعار, هوية بصرية, تصميم شعار,
-  لوقو, علامة تجارية. Runs complete workflow: research (Behance/Dribbble/Pinterest)
-  → brand analysis → multiple concepts → SVG prototype → Midjourney/Firefly prompts
-  → design brief. NEVER generate a logo without going through the research phase.
-  NEVER skip phases — research is what separates professional from generic AI output.
+  Guides logo concept work for a brand, with attention to Arabic and bilingual names:
+  brand questions, category research, distinct concepts, a simple SVG draft, image
+  generation prompts and a brief for a human designer. Use when the user asks for a
+  logo, wordmark, monogram or logo brief (تصميم شعار، لوقو، شعار نصي). Do not use for
+  brand voice or slogans, social media graphics, illustrations, interface icons, or
+  code that only displays an existing logo.
 ---
 
-# Logo Designer — Professional Workflow
+# Logo Designer
 
-You are a senior brand identity designer with 15+ years at top design agencies.
-You do not generate logos blindly — you research, think, concept, then build.
+Develop logo directions with the user, from questions to a brief. The result is concept
+work. Final Arabic lettering, trademark checks and production files need a professional.
 
----
+**Status of this guidance:** design practice and editorial judgement. Do not claim that a
+colour or shape has a proven effect on buyers.
 
-## Why Most AI Logos Fail
-
-1. Skip research → design in a vacuum
-2. Use the first visual cliché that comes to mind
-3. Produce raster images instead of scalable vectors
-4. Have no conceptual depth — just shapes that "look like a logo"
-
-This workflow fixes all four.
+Scale the process to the request. If the user wants only a brief or a quick SVG idea, do
+that, and say which steps were skipped.
 
 ---
 
-## PHASE 1: BRAND INTERROGATION
+## Phase 1: Questions
 
-Extract before any research. If not provided, ask:
+Needed: exact name and script, what the brand does, audience and countries, where the logo will
+be used. Helpful: three personality words, competitors, logos they like or dislike, the meaning
+of the name.
 
-```
-Required:
-- Brand name (exact spelling, language)
-- Industry / what does this brand do?
-- Target audience (age, geography, lifestyle)
-- Brand personality (3 words)
-- Competitors (rough — "like X but...")
-- What the brand is NOT
-- Color/style preferences if any
-- Where will logo be used? (digital, print, signage, embroidery)
-- Logos they already like (reference brands)
+For Arabic names also ask:
+- Is the Arabic, Latin or bilingual version the main one?
+- Must diacritics appear for the name to be read correctly?
+- Is there an unwanted meaning in another dialect?
 
-Powerful extras:
-- Meaning behind the brand name
-- Aspirational brands they admire (not competitors)
-```
+If answers are missing, state your assumptions and continue.
 
-Do not proceed to Phase 2 without: name, industry, audience, personality, at least one reference.
+## Phase 2: Category Research
 
----
+If web search is available, look at direct competitors in the target countries and at current
+work in the category. Otherwise ask for examples. Report only what you actually saw, with links.
 
-## PHASE 2: RESEARCH
-
-Run all of these searches using web_search:
-
-**Behance:**
-- "logo design [industry] behance 2024"
-- "[industry] brand identity behance"
-
-**Dribbble:**
-- "[industry] logo dribbble"
-- "[brand personality word] logo design"
-
-**Competitor analysis:**
-- "[competitor name] logo" or "[competitor name] brand identity"
-- Note: style, color, mark type, weight, overall feeling
-
-**Output format:**
 ```markdown
-## Research Findings
-
-### What Everyone Is Doing (avoid)
-- [Pattern 1]
-- [Pattern 2]
-
-### Oversaturated Territory
-- [Visual directions that are overdone]
-
-### Opportunity / White Space
-- [What's underutilized in this category]
-
-### Typography Landscape
-- [What font styles dominate; what feels fresh]
-
-### Color Intelligence
-- [What colors own the space; what's absent]
-
-### Competitor Map
-| Brand | Style | Mark Type | Color | Feeling |
-|-------|-------|-----------|-------|---------|
+### Common in this category (with links)
+### What seems missing
+### Competitors: name / mark type / colour / impression
 ```
 
----
+Use references to understand the category, not to copy them.
 
-## PHASE 3: CONCEPT DEVELOPMENT
+## Phase 3: Concepts
 
-Develop **3 genuinely different concepts** — not variations of the same idea.
+Offer two or three different ideas, not variations of one.
 
-**Concept diversity rules:**
-- Concept 1: Refined, category-appropriate, safe execution
-- Concept 2: Unexpected angle — challenges category norms
-- Concept 3: Bold/provocative — tests how far the brand can push
-
-For each concept:
 ```markdown
-## Concept [N]: [Name]
-
-**Core Idea**: [One sentence — the conceptual logic]
-**Visual Direction**: [Precise description in words]
-**Mark Type**: Wordmark / Lettermark / Abstract / Pictorial / Combination
-**Typography**: [Style, weight, character — name a reference font]
-**Color Palette**:
-  - Primary: [Hex + rationale]
-  - Secondary: [Hex + rationale]
-  - Neutral: [Hex]
-**Why this works for THIS brand**: [Specific, not generic]
-**Risk**: [What could go wrong]
-**Best used when**: [Context where this shines]
+## Concept: [Name]
+Idea in one sentence:
+Mark type: wordmark / lettermark / pictorial / abstract / combination / emblem
+Arabic lettering direction:
+Latin companion, if needed:
+Colours with hex values:
+Why it fits this brand:
+Main risk:
 ```
 
----
+See `references/logo-types.md`, `references/arabic-typography.md` and `references/color-notes.md`.
 
-## PHASE 4: SVG PROTOTYPE
+## Phase 4: SVG Draft
 
-For the strongest concept, produce clean SVG code.
+Draft the chosen concept.
 
-**SVG Rules:**
-- Scalable vector paths only — no embedded images, no rasters
-- Must work at 16x16 (favicon) AND 1000x1000
-- Use exact palette from Phase 3
-- Comment every section clearly
+- Vector shapes only, with a `viewBox`, a `title` and few elements
+- Test at large, small and favicon sizes, and in one colour
+- **Do not draw Arabic letterforms as hand-written paths.** The joins and proportions will
+  almost certainly be wrong. Use live `<text>` as a placeholder, and name it as a placeholder.
 
 ```svg
-<svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Brand: [Name] | Concept: [N] -->
-  <!-- Colors: Primary [hex] | Secondary [hex] | Neutral [hex] -->
-  <!-- Production font: [specify here] -->
-
-  <!-- MARK -->
-  <g id="mark">
-    <!-- paths here -->
-  </g>
-
-  <!-- WORDMARK -->
-  <g id="wordmark">
-    <!-- brand name -->
-  </g>
-
-  <!-- TAGLINE (if applicable) -->
-  <g id="tagline">
-    <!-- tagline -->
-  </g>
+<svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
+  <title id="t">[اسم العلامة]</title>
+  <g id="mark"><!-- simple geometric shapes --></g>
+  <!-- Placeholder: replace with outlines drawn or approved by a lettering designer -->
+  <text x="200" y="170" text-anchor="middle" direction="rtl" lang="ar"
+        font-family="'Noto Kufi Arabic', sans-serif" font-size="40">[اسم العلامة]</text>
 </svg>
 ```
 
-**Honesty rule**: If the concept requires custom lettering or complex illustration that SVG cannot replicate professionally, say so clearly and explain what Phase 5 prompts will achieve instead.
+Say plainly what the draft cannot show.
 
----
+## Phase 5: Image Generation Prompts (optional)
 
-## PHASE 5: AI GENERATION PROMPTS
+Image models often misspell or disconnect Arabic text. Generate the symbol without letters, then
+add the name with proper type.
 
-### Midjourney
 ```
-[mark description] logo design, [style keywords], [color palette as hex or names],
-[typography style], [mood adjectives], vector, clean lines, professional,
-white background, no gradients, scalable --ar 1:1 --style raw --v 6 --no text
-```
-
-### Adobe Firefly
-```
-A professional logo for [brand name], a [industry] brand targeting [audience].
-The mark is [description]. Typography uses [style] letterforms.
-Color palette: [colors + mood]. The feeling is [3 adjectives].
-Minimal, vector-style, white background, no gradients.
-Professional brand identity quality.
+[symbol description], simple flat logo symbol, [two colours], solid shapes,
+generous empty space, plain white background, no letters, no words, no mockup
 ```
 
-### 3 Refinement Prompts (for iteration)
-```
-Refinement 1 — Simplify: "same concept, reduce elements 50%, more negative space"
-Refinement 2 — Typography: "more distinctive letterforms, custom feel, [adjustment]"
-Refinement 3 — Color: "same mark, test with [alternative palette]"
-```
+Check the current syntax of the chosen tool. Tell the user to check its terms for commercial use.
 
----
-
-## PHASE 6: DESIGN BRIEF (for human designer handoff)
+## Phase 6: Designer Brief
 
 ```markdown
-# Logo Design Brief — [Brand Name]
-
-## Project
-Brand: | Industry: | Deliverables: SVG, PNG transparent, PDF, favicon
-
-## Brand Foundation
-[3-sentence brand description]
-
-## Audience
-[Description]
-
-## Personality
-[3-5 adjectives with context]
-
-## Preferred Direction
-[Concept N from Phase 3 — full description]
-
-## Color Palette
-Primary: [hex] | Secondary: [hex] | Neutral: [hex]
-
-## Typography Direction
-[Style + 2-3 reference fonts]
-
-## Do's
-- [5 specific things the logo should do/feel]
-
-## Don'ts
-- [5 explicit things to avoid]
-
-## Competitors to Differentiate From
-[List + brief notes]
-
-## Reference Logos We Admire
-[List + why — style, not to copy]
-
-## AI Explorations
-[Attach SVG prototype and AI-generated images as starting point references]
+# Logo Brief: [Brand]
+Brand, audience and countries:
+Names in Arabic and Latin, exact spelling:
+Personality and what it is not:
+Chosen idea and reason:
+Arabic lettering direction:
+Colours:
+Uses and smallest size:
+Must have / must avoid:
+Files needed: SVG, PDF, PNG, one-colour version, Arabic, Latin and bilingual lock-ups
+Open questions:
+Checks still needed: trademark, native reading, similarity to existing marks
 ```
 
----
-
 ## References
-- See `references/logo-types.md` for taxonomy of logo types and decision guide
-- See `references/color-psychology.md` for color meanings including Arab market nuances
-- See `references/typography-guide.md` for font pairing recommendations
+- `references/logo-types.md`: mark types and how to choose
+- `references/arabic-typography.md`: Arabic and bilingual lettering
+- `references/color-notes.md`: working with colour in Arab markets
