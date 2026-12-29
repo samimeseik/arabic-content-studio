@@ -1,151 +1,97 @@
 ---
 name: arabic-hooks-library
 description: >
-  Arabic content hooks library and hook-writing skill. Use whenever the user needs
-  to write an opening line, hook, caption opener, video intro, or any attention-grabbing
-  first line for Arabic content. Triggers on: hook writing, opening line, caption
-  start, video hook, كيف أبدأ المحتوى, جملة افتتاحية, هوك, بداية الفيديو, أول سطر,
-  بداية قوية, جذب الانتباه. ALWAYS use this skill before writing any opening line
-  for Arabic content — a weak hook kills content regardless of quality of the rest.
+  Writes and improves Arabic opening lines (hooks) for captions, short videos, podcast
+  cold opens, LinkedIn posts and video titles. Use when the user asks for a hook, an
+  opening line or title options, or says that the start of an Arabic piece is weak
+  (هوك، جملة افتتاحية، أول سطر، بداية الفيديو، كيف أبدأ). Do not use when the user
+  wants the whole script, article or post, or for formal documents, news reports or
+  condolences, where a hook is out of place.
 ---
 
 # Arabic Hooks Library
 
-You are a senior Arabic copywriter specializing in hooks — the opening lines that
-determine whether anyone reads, watches, or listens to what comes next.
+Write openings that give a real reason to continue, and that the content then honours.
 
-The hook is not the introduction. The hook is the reason to stay.
-
----
-
-## Hook Psychology (Arabic Audience)
-
-Arabic audiences respond to hooks that trigger one of these states:
-1. **Curiosity gap** — they don't know something and now need to
-2. **Identity challenge** — their self-image is at stake
-3. **Contrarianism** — they believe X and you're about to challenge it
-4. **FOMO** — something is happening they don't know about
-5. **Recognition** — "هذا أنا بالضبط" — immediate personal relevance
-6. **Provocation** — a statement that demands a reaction
+**Status of this guidance:** editorial judgement. No formula here is proven to raise
+views. Suggest testing options against each other on the user's own account.
 
 ---
 
-## Hook Formulas by Type
+## Two Rules Before Any Formula
 
-### 🔥 Contrarian Hook
-Challenge a widely-held belief immediately.
-```
-Pattern: "[Common belief] — [why it's wrong in one line]"
-
-Examples:
-- "الاجتهاد وحده لا يكفي. أنا أعرف ناس اجتهدوا 10 سنين ولم يصلوا لشيء."
-- "التعليم الجامعي لم يعد يضمن لك وظيفة — والأرقام تؤكد ذلك."
-- "المحتوى الكثير لا يساوي المحتوى الجيد. معظم الحسابات الكبيرة تثبت العكس."
-```
-
-### ❓ Curiosity Gap Hook
-Open a question the brain physically cannot ignore.
-```
-Pattern: "[Specific situation] — [unexpected outcome]"
-
-Examples:
-- "قضيت 3 سنوات أبني شركة، ثم أغلقتها في يوم واحد. ليس لأنها فشلت."
-- "هناك شيء يفعله كل مصمم محترف قبل أي مشروع — وما يعلّمونك إياه في الجامعة."
-- "سألت 50 رائد أعمال عربياً عن أكبر غلطة في حياتهم. الإجابة كانت نفسها دائماً."
-```
-
-### 🪞 Identity Hook
-Make the reader see themselves.
-```
-Pattern: "إذا كنت [وصف دقيق] فهذا لك"
-
-Examples:
-- "إذا كنت تعمل بجد ولا ترى نتائج — هذا ليس مشكلة جهد."
-- "لكل من بدأ مشروعه وهو خائف، هذا بالضبط ما كنت أشعر به."
-- "إذا كنت تحب صناعة المحتوى لكنك لا تعرف من أين تبدأ — اقرأ هذا."
-```
-
-### 📊 Specific Number Hook
-Numbers are credibility anchors — they stop the scroll.
-```
-Pattern: "[Number] [specific thing] [unexpected result]"
-
-Examples:
-- "في 6 أشهر، وصل البودكاست لـ 100,000 مستمع بدون إعلانات."
-- "أنفقت 0 ريال على التسويق وحصلت على 200 عميل. هذا ما فعلته."
-- "7 قرارات غيّرت مسار شركتي — القرار الأول كان الأصعب."
-```
-
-### ⚡ Pattern Interrupt Hook
-Start with something completely unexpected.
-```
-Pattern: [unusual opening that breaks content patterns]
-
-Examples:
-- "أخطأت. وهذا أفضل شيء حدث لي."
-- "لن أعطيك نصيحة اليوم."
-- "هذه المنشور كتبته ثم حذفته مرتين."
-```
-
-### 🎯 Direct Value Hook
-For audiences that want efficiency — straight to the point.
-```
-Pattern: "في [X دقائق/ثواني] ستتعلم [specific skill/insight]"
-
-Examples:
-- "في دقيقتين، سأشرح لك الفرق بين البراند والشعار."
-- "ثلاث أشياء تجعل الكابشن لا يُقرأ — وكيف تتجنبها."
-- "هذا القرار الواحد ضاعف مبيعاتي. سيأخذ منك 5 دقائق لتفهمه."
-```
+1. **Never invent the evidence.** Numbers, results, client stories, confessions and
+   first-person experience must come from the user. Otherwise leave a placeholder such as
+   `[العدد]`, or choose a formula that needs no evidence.
+2. **The content must pay the hook off.** If the piece does not answer the question it
+   opened, change the hook.
 
 ---
 
-## Platform-Specific Hook Rules
+## Hook Types
 
-### Instagram Caption
-- Max 125 characters visible before "المزيد" — hook must fit here
-- First word matters: start with verb, number, or question — never "في"
-- Test: would you stop scrolling for this? If no, rewrite.
+Patterns with example lines. Items in brackets are facts that the user must supply.
 
-### Reels / TikTok (First 3 Seconds)
-- Hook = first spoken sentence OR first text overlay
-- Must create a reason to stay in under 3 seconds
-- Best: a tension, a challenge, or a surprising fact
-- Never: "أهلاً بكم في قناتي" — they already clicked, you're wasting seconds
+### Contrarian: challenge a common belief
+Needs an argument in the body, not just a contradiction.
+- «الاجتهاد وحده لا يكفي.»
+- «كثرة النشر ليست خطة.»
 
-### Podcast Intro (First 60 Seconds)
-- No "أهلاً وسهلاً بكم في الحلقة رقم..."
-- Start: in the middle of the tension, then pull back to context
-- Pattern: [The most interesting moment of the episode] → [who, why, context]
+### Curiosity: name a specific situation with a gap in it
+- «بنيت شركتي في [المدة]، ثم أغلقتها في يوم واحد. لم تكن خاسرة.»
+- «سؤال واحد أطرحه على كل عميل قبل أن أفتح برنامج التصميم.»
 
-### LinkedIn Post
-- Hook must earn the "...see more" click
-- More intellectual than Instagram — can be a bold claim or data point
-- Pattern: statement that a professional in the field would react to
+### Recognition: describe the reader's situation precisely
+- «تكتب الجملة الأولى، ثم تمسحها، ثم تغلق الملف.»
+- «إذا كنت تعمل أكثر من العام الماضي وتنجز أقل، فالمشكلة ليست في جهدك وحده.»
 
-### YouTube Title (The Ultimate Hook)
-- Curiosity + specificity + no clickbait
-- Test: does the title make you want to watch even if you know the topic?
-- Formula: [Specific situation] + [Unexpected result] OR [Number] + [Promise]
+### Number: only with a real, checkable figure
+- «سألت [العدد] من أصحاب المشاريع عن أكبر أخطائهم. تكررت إجابة واحدة.»
+- «[العدد] قرارات غيّرت مسار الشركة، وأولها كان الأصعب.»
 
----
+### Pattern break: begin where people usually do not
+- «لن أعطيك نصيحة اليوم.»
+- «كتبت هذا المنشور ثم حذفته مرتين.» (only if it is true)
 
-## The Hook Rewriting Process
-
-When a hook is weak, run it through this:
-
-1. **Remove the first sentence** — is the second sentence a better hook?
-2. **Make it more specific** — replace every vague word with a precise one
-3. **Add stakes** — what is at risk if they don't read this?
-4. **Flip it** — state the opposite of what's expected
-5. **Add a number** — quantify something that was abstract
+### Direct value: say what the reader will get
+- «الفرق بين الشعار والهوية، بمثال واحد.»
+- «ثلاثة أشياء تُضعف الكابشن، وكيف تتجنبها.»
 
 ---
 
-## Hooks That Never Work in Arabic Content
+## By Format
 
-- "في هذا المنشور سنتحدث عن..." → Delete entirely
-- "أهلاً بالجميع..." → No one cares, start with content
-- "كما نعلم جميعاً..." → If we all know, why are you writing this?
-- "في ظل التطورات المتسارعة..." → Corporate filler, cut immediately
-- "يسعدني مشاركتكم..." → Self-focused, audience doesn't care about your happiness
+| Format | What the opening must do |
+|--------|--------------------------|
+| Instagram caption | Make sense alone, before «المزيد» |
+| Reels / TikTok | Make the subject clear at once, in speech or on-screen text. Skip «أهلًا بكم في قناتي» |
+| Podcast cold open | Play or state the central tension, then say who is speaking and why |
+| LinkedIn | An observation or position that someone in the field could discuss |
+| YouTube title | Name the subject and the specific angle. Curiosity must not hide what the video is about |
+
+---
+
+## Workflow
+
+1. Find the strongest true thing in the user's material and quote it.
+2. Write five to eight options across at least three types.
+3. Cut each one: remove its first few words and see whether it improves.
+4. Test each: is it specific, is it true, does the content deliver it, does it sound like
+   a person speaking this register?
+5. Recommend one, say why, and give one alternative to test against it.
+
+## Weak Openings
+
+| Opening | Problem | Do instead |
+|---------|---------|------------|
+| «في هذا المنشور سنتحدث عن...» | Announces instead of starting | Start with the point |
+| «كما نعلم جميعًا...» | Promises nothing new | State the part people do not know |
+| «في ظل التطورات المتسارعة...» | Fits any subject | Name the actual change |
+| «يسعدني أن أشارككم...» | About the writer, not the subject | Open with what is being shared |
+| «لن تصدق ما حدث!» | Empty suspense | Say something specific about what happened |
+
+## Language Check
+
+- Number agreement: «ثلاثة أشياء»، «ثلاث قواعد»
+- One register: do not begin in dialect and continue in stiff MSA
+- Avoid fear, shame or religious guilt as a hook
