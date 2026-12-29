@@ -1,198 +1,115 @@
 ---
 name: content-repurposing
 description: >
-  Arabic content repurposing and atomization skill. Use whenever the user wants
-  to turn one piece of content into multiple formats, extract clips from a podcast
-  or video, repurpose an article into social content, or build a full content
-  calendar from a single asset. Triggers on: repurpose content, content atomization,
-  turn episode into posts, extract clips, content calendar from podcast, إعادة توظيف
-  المحتوى, تحويل البودكاست لمنشورات, مقاطع من الحلقة, تقطيع المحتوى, كلاود.
-  ALWAYS use this skill when the user has an existing asset and wants to maximize
-  its distribution — never create from scratch when repurposing is an option.
+  Turns one finished Arabic asset (episode, video, interview, article or transcript)
+  into other formats: clips, threads, carousels, quote cards, LinkedIn posts, messages
+  and articles. Use when the user already has a source piece and wants pieces derived
+  from it (إعادة توظيف المحتوى، تحويل الحلقة إلى منشورات، مقاطع من الحلقة). Do not use
+  when there is no source asset, for producing the original episode, for reposting other
+  people's work, or for editing video files directly.
 ---
 
 # Content Repurposing
 
-You are a content strategist specializing in Arabic content atomization —
-extracting maximum value from every asset across every platform.
+Turn a finished piece into a small number of pieces that each stand alone.
 
-The rule: **One pillar asset = minimum 8 pieces of content.**
-
----
-
-## The Repurposing Stack
-
-```
-ONE PILLAR ASSET
-(Podcast episode / YouTube video / Long-form article / Interview)
-           ↓
-    ┌──────┴──────┐
-    DIRECT CUTS   DERIVATIVE CONTENT
-```
+**Status of this guidance:** editorial judgement. There is no required number of outputs:
+three strong pieces are better than eight thin ones.
 
 ---
 
-## Input: What You Need From the User
+## Inputs
 
-Before repurposing, extract:
-```
-1. What is the original asset? (type + link or transcript)
-2. What platforms do you publish on?
-3. What's the brand voice? (formal / conversational / energetic)
-4. What's the single most valuable insight from this asset?
-5. Any quotes or moments the creator wants highlighted?
-```
+1. The source: transcript, text or file. A title or description is not enough for quotes.
+2. Confirmation that the user has the right to reuse it, including the guest's agreement
+3. Channels actually in use, and the hours available
+4. Brand voice and dialect
+5. Moments that must be used or avoided
 
-If transcript isn't provided: ask for it, or work from description.
+No transcript? Ask for one. You may offer angles based on a description, but do not write
+quotes or timestamps.
 
 ---
 
-## The 8-Asset Repurposing Framework
+## Workflow
 
-For every pillar asset, produce the following:
+1. **Find the units.** List five to ten moments with timestamp or paragraph: a claim, story,
+   disagreement, instruction or striking line. Use `references/clip-selection.md`.
+2. **Match unit to format.** Do not force every unit into every format.
+3. **Write for the new channel.** Add the context a newcomer lacks.
+4. **Verify.** Compare quotes with the source, word for word.
+5. **Schedule** within the team's capacity.
 
-### 1. YouTube / Platform Full Episode
-The original. Ensure:
-- Chapters added (timestamps)
-- SEO-optimized title and description
-- Cards and end screens planned
-
-### 2. Instagram Reel / TikTok (60-90 seconds)
-```
-Selection criteria: Find the 60-second window that contains:
-- A surprising statement OR
-- A story with a clear arc OR
-- A counter-intuitive insight
-
-Script format:
-[Hook — restate the most surprising line as opening]
-[Core clip — the moment itself]
-[Text overlay — key quote on screen]
-[CTA — "الحلقة الكاملة في البايو"]
-```
-
-### 3. Twitter/X Thread (Arabic)
-```
-Format:
-Tweet 1: The most provocative/surprising insight (hook)
-Tweet 2-6: Supporting points, one per tweet, numbered
-Tweet 7: The takeaway / so what
-Tweet 8: CTA + link to full asset
-
-Rules:
-- Each tweet must standalone — no "continued..."
-- Numbers work: "7 أشياء تعلمتها من حديث [ضيف]:"
-- Don't summarize — extract the gold
-```
-
-### 4. LinkedIn Post (Arabic, MSA)
-```
-Format:
-[Personal story or observation — 2-3 lines]
-[Bridge to the episode insight]
-[The insight itself — made professional/applicable]
-[Closing question or reflection]
-[Link + context]
-
-Tone: More formal than Instagram; still personal
-Length: 150-300 words max
-```
-
-### 5. Instagram Carousel (5-7 slides)
-```
-Slide 1: Title card — hook question or bold statement
-Slide 2-5/6: One insight per slide
-  - Headline (max 8 words)
-  - 2-line explanation
-  - Simple visual direction
-Last slide: CTA + episode info
-
-Design note: Visual consistency across slides — same template
-```
-
-### 6. Quote Cards (3-5 images)
-```
-Best pull quotes from the asset — criteria:
-- Under 20 words
-- Standalone — makes sense without context
-- Emotionally resonant OR intellectually surprising
-- Attributed to speaker if interview
-
-For each: Arabic text + speaker name + episode branding
-```
-
-### 7. WhatsApp / Telegram Newsletter Message
-```
-Format (personal, direct, short):
-
-[First name] —
-
-شاركتنا [الضيف/الموضوع] هالأسبوع بـ [one-line insight].
-
-أكثر شي لفت انتباهي: [specific quote or moment]
-
-الحلقة كاملة: [link]
-
-— [Host name]
-
-Length: Max 5 lines. This is a message, not a newsletter.
-```
-
-### 8. Short Blog Post / Newsletter Article
-```
-Angle: NOT a summary — a standalone piece inspired by one insight from the episode
-
-Structure:
-[Headline — new angle, different from episode title]
-[Opening — the insight as a standalone idea]
-[3 supporting points from the episode]
-[Original commentary from the creator]
-[CTA to full episode]
-
-Length: 400-600 words
-This should work even for someone who never listens to the podcast.
-```
+| Unit | Often suits |
+|------|-------------|
+| Complete short story | Vertical clip |
+| Argument with steps | Thread or carousel |
+| One memorable sentence | Quote card |
+| Professional lesson | LinkedIn post |
+| Idea that needs evidence | Article |
+| News for people who know you | WhatsApp or Telegram message |
 
 ---
 
-## Bonus Formats (When Relevant)
+## Formats
 
-### Episode Teaser (30 seconds)
-Best clip before episode release — creates anticipation, not summary.
-
-### Audiogram
-Quote card + audio waveform. Best moment, 15-30 seconds.
-
-### SEO Article (Long-form)
-2,000+ word article using the episode as source material.
-Target: keywords the episode topic covers that have search volume.
-
----
-
-## Repurposing Sequence (Timing)
-
+### Vertical clip
 ```
-Day -3 (before episode release): Teaser Reel
-Day 0 (release day): Full episode + Thread + LinkedIn
-Day +1: Carousel
-Day +2: Quote cards
-Day +3: WhatsApp newsletter
-Day +7: Blog post (SEO, slower burn)
-Day +14: Second Reel (different moment — squeeze more from the asset)
+Start and end timestamps:
+Opening line on screen:
+Context the viewer needs:
+Corrected Arabic captions:
+Where to find the full version:
 ```
 
+### Thread
+```
+First post: the main point, complete in itself
+Next posts: one step or argument each
+Last post: conclusion and link to the source
+```
+
+### Carousel
+```
+Slide 1: the question or claim
+Middle slides: one idea each, a short heading and a line or two
+Last slide: conclusion and source
+```
+
+### Quote card
+Exact words, speaker's name, source. If you shorten a quote, mark the cut with (...) and make
+sure the meaning is unchanged. Do not turn dialect into MSA inside quotation marks.
+
+### LinkedIn post
+One lesson in the first person, only if the author really holds that view or had that
+experience. Credit the guest.
+
+### WhatsApp or Telegram message
+```
+[الاسم]، أهلًا.
+حلقة هذا الأسبوع مع [الضيف] عن [الموضوع].
+أكثر ما استوقفني: [اقتباس أو فكرة محددة].
+الحلقة كاملة: [الرابط]
+```
+Send only to people who agreed to receive messages.
+
+### Article
+A new piece built on one idea from the source, with its own structure and added evidence. It is
+not a transcript or a recap.
+
 ---
 
-## Quality Rules
+## Release Order
 
-- Never summarize — **extract the gold**, don't recap the whole thing
-- Each piece must work standalone — no "as I said in the episode"
-- The Reel hook must be the most surprising moment, not the introduction
-- Quote cards: if you wouldn't screenshot it, don't make it a quote card
-- Every piece of content should make someone want to find the original — that's the metric
+A simple sequence: announce, publish the source, then release one derived piece at a time while
+there is something new to say. Set the gaps by team capacity and audience response.
 
----
+## Quality Check
+
+- Does it make sense to someone who never saw the source?
+- Is the quote exact and fair to the speaker?
+- Is the angle different from the pieces already published?
+- Is there a clear path to the full version?
 
 ## References
-- See `references/clip-selection.md` for criteria on choosing the best moments to extract
-- See `references/repurposing-by-platform.md` for platform-specific repurposing rules
+- `references/clip-selection.md`: choosing and checking moments
