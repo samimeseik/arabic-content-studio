@@ -1,0 +1,57 @@
+name: User experience report · تجربة مستخدم
+description: Tell us what worked and what did not · أخبرنا بما نجح وما لم ينجح
+title: "[EXPERIENCE] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include client material or personal data.
+        هذا البلاغ علني. لا تضع فيه مواد عملاء أو بيانات شخصية.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill · المهارة
+      options:
+        - arabic-content-producer
+        - arabic-hooks-library
+        - arabic-brand-voice
+        - arabic-culture-guide
+        - arabic-seo-distributor
+        - podcast-production
+        - content-repurposing
+        - logo-designer
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Where did you use it? · أين استخدمتها؟
+      placeholder: Claude app / Claude Code
+  - type: textarea
+    id: task
+    attributes:
+      label: What did you ask for? · ماذا طلبت؟
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What worked, and what did you have to correct? · ما الذي نجح، وما الذي احتاج إلى تصحيح؟
+    validations:
+      required: true
+  - type: input
+    id: dialect
+    attributes:
+      label: Dialect or audience, if relevant · اللهجة أو الجمهور، إن كان ذلك مهمًا
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Permission to quote · إذن الاقتباس
+      description: Optional. If you leave it empty, we will not quote you. · اختياري. إذا تركته فارغًا فلن نقتبس كلامك.
+      options:
+        - label: The maintainers may quote this report in the project with my GitHub username. · أوافق على اقتباس هذا البلاغ في المشروع مع ذكر اسم حسابي على GitHub.
+  - type: input
+    id: attribution
+    attributes:
+      label: Different attribution, if you prefer · صيغة أخرى لذكر الاسم، إن رغبت
+      placeholder: Anonymous · دون ذكر الاسم
