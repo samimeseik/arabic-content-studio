@@ -1,122 +1,75 @@
-# 🎙️ Arabic Content Studio — Claude Skills Pack
+# Arabic Content Studio
 
-> A professional skill library for Claude, purpose-built for Arabic content teams.
-> Research-backed. Production-ready. No generic AI output.
+[العربية](./README.ar.md) · [Examples](./examples/README.md) · [Changelog](./CHANGELOG.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Skills](https://img.shields.io/badge/Skills-8-blue.svg)]()
-[![Arabic](https://img.shields.io/badge/Language-Arabic-green.svg)]()
+Eight open-source [skills for Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+that help with Arabic content work: scripts, hooks, brand voice, dialect adaptation, search,
+podcasts, repurposing and logo concepts.
 
----
+**Who it is for:** Arabic-speaking writers, editors, podcasters and small content teams.
 
-## What This Is
+**Status: early-stage.** The skills contain editorial guidance, not research findings. Factual
+claims link to a source, or are marked as general knowledge or judgement. The dialect material
+still needs review by native speakers of each dialect. Always have a person check the output.
 
-A set of **Claude Skills** that give Claude deep expertise in Arabic content production.
-Not generic "write in Arabic" prompts — these encode professional workflows, cultural intelligence, and platform-specific knowledge.
+## Skills
 
-Built for Arabic media companies, content studios, and creators who want Claude to operate like a senior Arabic content team.
+| Skill | Use it to |
+|-------|-----------|
+| [`arabic-content-producer`](./skills/arabic-content-producer/SKILL.md) | Draft or edit scripts, articles, posts and captions |
+| [`arabic-hooks-library`](./skills/arabic-hooks-library/SKILL.md) | Write and improve opening lines and titles |
+| [`arabic-brand-voice`](./skills/arabic-brand-voice/SKILL.md) | Define or audit how a brand sounds in Arabic |
+| [`arabic-culture-guide`](./skills/arabic-culture-guide/SKILL.md) | Adapt content to a country, dialect and calendar |
+| [`arabic-seo-distributor`](./skills/arabic-seo-distributor/SKILL.md) | Research keywords, write titles and plan distribution |
+| [`podcast-production`](./skills/podcast-production/SKILL.md) | Plan, record, brief and publish an episode |
+| [`content-repurposing`](./skills/content-repurposing/SKILL.md) | Turn one finished piece into other formats |
+| [`logo-designer`](./skills/logo-designer/SKILL.md) | Explore logo ideas and prepare a designer brief |
 
----
+## Install
 
-## Skills Index
+Get the files with **Code → Download ZIP** on the repository page, or clone them:
 
-| Skill | What It Does |
-|-------|-------------|
-| [`arabic-content-producer`](./skills/arabic-content-producer/) | Scripts, podcasts, Reels, articles with professional quality rules |
-| [`arabic-culture-guide`](./skills/arabic-culture-guide/) | Dialect map, regional intelligence, cultural sensitivities |
-| [`arabic-brand-voice`](./skills/arabic-brand-voice/) | Brand tone, style guides, editorial voice calibration |
-| [`arabic-seo-distributor`](./skills/arabic-seo-distributor/) | Arabic SEO, hashtags, platform strategy per channel |
-| [`arabic-hooks-library`](./skills/arabic-hooks-library/) | Hook formulas, opening lines, attention-grabbing copy |
-| [`logo-designer`](./skills/logo-designer/) | Research → Concept → SVG → AI Prompts → Design Brief |
-| [`podcast-production`](./skills/podcast-production/) | Full episode workflow: prep → structure → edit → publish |
-| [`content-repurposing`](./skills/content-repurposing/) | 1 asset → 8+ formats across all platforms |
-
----
-
-## Quick Start
-
-### Claude Desktop
-1. Clone this repo
-   ```bash
-   git clone https://github.com/smeseik-ai/arabic-content-studio.git
-   ```
-2. Open **Claude Desktop → Settings → Skills**
-3. Add path to any skill folder, e.g. `./skills/arabic-content-producer`
-4. Claude uses the skill automatically when relevant
-
-### Claude.ai Project
-Copy any `SKILL.md` contents into your Claude project's custom instructions.
-
-### Claude Code
 ```bash
 git clone https://github.com/smeseik-ai/arabic-content-studio.git
-# Reference the skills/ directory in your project
+cd arabic-content-studio
 ```
 
----
+### Claude apps
 
-## Repo Structure
+Each skill is uploaded separately.
 
-```
-arabic-content-studio/
-├── README.md
-├── skills/
-│   ├── arabic-content-producer/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       ├── arabic-registers.md
-│   │       └── platform-formats.md
-│   ├── arabic-culture-guide/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       └── cultural-calendar.md
-│   ├── arabic-brand-voice/
-│   │   └── SKILL.md
-│   ├── arabic-seo-distributor/
-│   │   └── SKILL.md
-│   ├── arabic-hooks-library/
-│   │   └── SKILL.md
-│   ├── logo-designer/
-│   │   ├── SKILL.md
-│   │   └── references/
-│   │       ├── color-psychology.md
-│   │       └── logo-types.md
-│   ├── podcast-production/
-│   │   └── SKILL.md
-│   └── content-repurposing/
-│       └── SKILL.md
-├── docs/
-│   └── how-to-add-skills.md
-└── .github/
-    └── ISSUE_TEMPLATE/
-        └── new-skill.md
+1. Turn on code execution and file creation in **Settings → Capabilities**. On Team and
+   Enterprise plans, an owner controls this and may restrict uploads.
+2. Compress **one skill folder**, for example `skills/arabic-hooks-library`, not the whole
+   repository:
+   ```bash
+   cd skills && zip -r arabic-hooks-library.zip arabic-hooks-library
+   ```
+3. In Claude, open **Plugins → Add → Upload plugin** and choose the ZIP. If your sidebar shows
+   **Customize** instead, use **Customize → Skills → + → Create skill → Upload a skill**.
+4. Check that the skill is switched on, then ask for something it covers.
+
+Menus change; see [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+if yours look different.
+
+### Claude Code
+
+Copy the skills you want into your personal folder, available in all projects:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills/arabic-hooks-library ~/.claude/skills/
 ```
 
----
-
-## Philosophy
-
-These skills are **opinionated**. They encode real professional knowledge:
-- Register differences between MSA and Arabic dialects
-- Platform algorithm behavior for Arabic content
-- Cultural sensitivities by region
-- Content formats that actually perform in Arab markets
-
-Generic prompts produce generic output. These skills produce professional output.
-
----
+For one project only, use `.claude/skills/` inside that project. Claude loads a skill when it is
+relevant, or you can type `/arabic-hooks-library`. If it does not appear, run `/reload-skills`.
+See the [Claude Code documentation](https://code.claude.com/docs/en/skills).
 
 ## Contributing
 
-PRs welcome. See [`docs/how-to-add-skills.md`](./docs/how-to-add-skills.md).
-Every skill must contain real professional knowledge — no filler.
-
----
+Corrections from native speakers are especially useful. Read [CONTRIBUTING.md](./CONTRIBUTING.md),
+or report your experience, good or bad, with the issue template.
 
 ## License
 
-MIT — free to use, modify, and distribute.
-
----
-
-*Built with [Anthropic Claude Skills](https://docs.claude.ai) · Made for Arabic content teams*
+[MIT](./LICENSE). This is an independent project, not affiliated with or endorsed by Anthropic.
