@@ -65,6 +65,8 @@ For one project only, use `.claude/skills/` inside that project. Claude loads a 
 relevant, or you can type `/arabic-hooks-library`. If it does not appear, run `/reload-skills`.
 See the [Claude Code documentation](https://code.claude.com/docs/en/skills).
 
+The skills and examples were written with Claude.
+
 ## Contributing
 
 Corrections from native speakers are especially useful. Read [CONTRIBUTING.md](./CONTRIBUTING.md),

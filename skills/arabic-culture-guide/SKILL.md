@@ -103,8 +103,8 @@ For vocabulary, read `references/dialect-vocabulary.md`.
 | Tone | MSA | Conversational examples |
 |------|-----|-------------------------|
 | Formal | «وفقًا لـ»، «أعلنت»، «يشير التقرير إلى» | Usually stay in MSA |
-| Warm | «تخيّل معي»، «ربما مررت بهذا» | Egyptian «تخيّل كده»; Gulf «تخيّل معي» |
-| Energetic | «ابدأ الآن»، «لا يفوتك» | Egyptian «يلا»; Gulf «لا يفوتك» |
+| Warm | «تخيّل معي»، «ربما مررت بهذا» | Egyptian «تخيّل معايا»; Gulf «تخيّل معي» |
+| Energetic | «ابدأ الآن»، «لا يفُتك» | Egyptian «يلا»; Gulf «لا يفوتك» |
 | Reflective | «أتساءل»، «في لحظة ما» | «ساعات بسأل نفسي» (Egyptian) |
 
 ---
