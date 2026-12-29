@@ -30,7 +30,7 @@ still needs review by native speakers of each dialect. Always have a person chec
 Get the files with **Code → Download ZIP** on the repository page, or clone them:
 
 ```bash
-git clone https://github.com/smeseik-ai/arabic-content-studio.git
+git clone https://github.com/samimeseik/arabic-content-studio.git
 cd arabic-content-studio
 ```
 

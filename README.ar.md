@@ -34,7 +34,7 @@
 <div dir="ltr">
 
 ```bash
-git clone https://github.com/smeseik-ai/arabic-content-studio.git
+git clone https://github.com/samimeseik/arabic-content-studio.git
 cd arabic-content-studio
 ```
 
