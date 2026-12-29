@@ -30,7 +30,7 @@ of Saudi Arabia. For "what", «وش» is common in Najd, «إيش» in Hejaz, «
   «الكتاب ده». In Gulf and Levantine it usually comes first: «هذا الكتاب»، «هالكتاب».
 - **Verb negation:** Egyptian wraps the verb, «ما عرفش» / «معرفش»; Moroccan does too,
   «ما عرفتش». Sudanese and Gulf normally use «ما» alone: «ما عرفت».
-- **Continuous present:** Levantine «عم بكتب», Egyptian «بكتب», Moroccan «كنكتب»،
+- **Continuous present:** Levantine «عم بكتب», Egyptian «بكتب», Moroccan «كنكتب»,
   Gulf often «قاعد أكتب».
 
 ## False Friends
